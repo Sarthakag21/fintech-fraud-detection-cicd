@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transaction Submitted</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="result-body">
+
+<div class="result-container">
+
+    <h1>Transaction Submitted Successfully</h1>
+
+    <div class="card">
+    <p><b>Transaction ID:</b> {{ txn.transaction_id }}</p>
+    <p><b>User ID:</b> {{ txn.user_id }}</p>
+    <p><b>Merchant ID:</b> {{ txn.merchant_id }}</p>
+    <p><b>Amount:</b> ₹ {{ txn.amount }}</p>
+    <p><b>Transaction City:</b> {{ txn.transaction_city }}</p>
+    <p><b>Payment Mode:</b> {{ txn.payment_mode }}</p>
+    <p><b>Transaction Time:</b> {{ txn.transaction_time }}</p>
+</div>
+
+    <a href="/">
+        <button>Submit Another Transaction</button>
+    </a>
+
+</div>
+
+</body>
+</html>

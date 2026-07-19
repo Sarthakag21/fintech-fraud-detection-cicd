@@ -1,0 +1,95 @@
+/* ---------- Background ---------- */
+
+.stApp{
+    background:#0B1220;
+}
+
+/* ---------- Header ---------- */
+
+.main-title{
+    font-size:40px;
+    font-weight:700;
+    color:white;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    color:#94A3B8;
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+/* ---------- KPI Cards ---------- */
+
+.kpi-card{
+    background:linear-gradient(135deg,#16213E,#1F4068);
+    padding:22px;
+    border-radius:18px;
+    border:1px solid #334155;
+    box-shadow:0 8px 24px rgba(0,0,0,.35);
+    transition:.3s;
+    min-height:150px;
+}
+
+.kpi-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 28px rgba(56,189,248,.35);
+}
+
+.kpi-icon{
+    font-size:28px;
+}
+
+.kpi-title{
+    color:#CBD5E1;
+    font-size:15px;
+    margin-top:10px;
+}
+
+.kpi-value{
+    color:white;
+    font-size:34px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.kpi-change{
+    color:#22C55E;
+    font-size:13px;
+    margin-top:8px;
+}
+
+/* ---------- Sidebar ---------- */
+
+[data-testid="stSidebar"]{
+    background:#111827;
+}
+
+[data-testid="stSidebar"] *{
+    color:white;
+}
+
+/* ---------- Charts ---------- */
+
+div[data-testid="stPlotlyChart"]{
+    background:#111827;
+    border-radius:18px;
+    padding:12px;
+    border:1px solid #334155;
+}
+
+/* ---------- DataFrame ---------- */
+
+[data-testid="stDataFrame"]{
+    border-radius:18px;
+    overflow:hidden;
+}
+
+/* ---------- Alert ---------- */
+
+.alert-box{
+    background:#3F1D1D;
+    padding:15px;
+    border-left:5px solid red;
+    border-radius:12px;
+}
