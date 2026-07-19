@@ -1,0 +1,4 @@
+variables:
+  databricks_host:
+    description: Azure Databricks Workspace URL
+    default: "https://adb-7405617551776827.7.azuredatabricks.net"
