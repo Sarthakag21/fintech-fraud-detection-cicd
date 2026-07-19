@@ -1,0 +1,8 @@
+bundle:
+  name: fintech-fraud-detection-cicd
+
+include:
+  - resources/*.yml
+
+workspace:
+  host: ${var.databricks_host}
